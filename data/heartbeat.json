@@ -1,10 +1,10 @@
 {
-  "last_pulse": "2026-12-29T18:05:28.680204+00:00",
+  "last_pulse": "2026-12-29T23:43:12.989612+00:00",
   "status": "healthy",
   "node_id": "pulse-node-01",
-  "total_pulses": 284,
+  "total_pulses": 285,
   "telemetry": {
-    "latency_ms": 19.1,
+    "latency_ms": 9.4,
     "memory_pressure": "nominal"
   }
 }
